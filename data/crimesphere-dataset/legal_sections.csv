@@ -1,0 +1,50 @@
+section_id,act,section_number,title,effective_from,effective_to,source,synthetic_demo_data,assumption_based,assumption_reason,confidence
+SEC-IPC-302,IPC,302,Murder,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-307,IPC,307,Attempt to murder,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-304,IPC,304,Culpable homicide not amounting to murder,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-304B,IPC,304B,Dowry death,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-363,IPC,363,Kidnapping,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-376,IPC,376,Rape,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-354,IPC,354,Assault on woman with intent to outrage modesty,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-354D,IPC,354D,Stalking,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-392,IPC,392,Robbery,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-395,IPC,395,Dacoity,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-379,IPC,379,Theft,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-406,IPC,406,Criminal breach of trust,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-420,IPC,420,Cheating and dishonestly inducing delivery of property,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-457,IPC,457,Lurking house-trespass by night,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-498A,IPC,498A,Cruelty by husband or relatives,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-147,IPC,147,Punishment for rioting,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-435,IPC,435,Mischief by fire or explosive substance,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-463,IPC,463,Forgery,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-370,IPC,370,Trafficking of person,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-IPC-383,IPC,383,Extortion,1860-01-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-103,BNS,103,Murder,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-109,BNS,109,Attempt to murder,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-105,BNS,105,Culpable homicide not amounting to murder,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-80,BNS,80,Dowry death,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-137,BNS,137,Kidnapping,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-64,BNS,64,Rape,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-74,BNS,74,Assault on woman with intent to outrage modesty,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-78,BNS,78,Stalking,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-309,BNS,309,Robbery,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-310,BNS,310,Dacoity,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-303,BNS,303,Theft,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-316,BNS,316,Criminal breach of trust,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-318,BNS,318,Cheating,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-331,BNS,331,House-breaking,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-85,BNS,85,Cruelty by husband or relatives,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-189,BNS,189,Unlawful assembly / rioting,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-324,BNS,324,Mischief by fire or explosive substance,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-336,BNS,336,Forgery,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-143,BNS,143,Trafficking of person,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-BNS-308,BNS,308,Extortion,2024-07-01,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-ITACT-66,ITACT,66,Computer related offences,2000-10-17,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-ITACT-66C,ITACT,66C,Identity theft,2008-10-27,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-ITACT-66D,ITACT,66D,Cheating by personation using computer resource,2008-10-27,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-ITACT-66E,ITACT,66E,Violation of privacy,2008-10-27,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-NDPS-20,NDPS,20,Punishment for cannabis-related offences,1985-11-14,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-NDPS-21,NDPS,21,Punishment for offences related to manufactured drugs,1985-11-14,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-POCSO-4,POCSO,4,Punishment for penetrative sexual assault,2012-11-14,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-MVACT-304A,MVACT,304A,Causing death by negligence (traffic),1988-07-01,2024-06-30,Public statute text (Govt of India Gazette notifications),False,False,,High
+SEC-POC-7,POC,7,Public servant taking gratification,1988-09-09,9999-12-31,Public statute text (Govt of India Gazette notifications),False,False,,High

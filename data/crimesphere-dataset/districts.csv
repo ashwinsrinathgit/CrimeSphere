@@ -1,0 +1,32 @@
+district_id,district_code,district_name,division,headquarters,population_2011_census,area_sq_km,population_density_per_sqkm_2011,latitude_approx,longitude_approx,established_date,source,synthetic_demo_data,assumption_based,assumption_reason,confidence
+DIST-BAG,BAG,Bagalkote,Belagavi,Bagalkote,1889752,6575,287.4,16.18,75.7,1997-08-15,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-BLU,BLU,Bengaluru Urban,Bengaluru,Bengaluru,9621551,2190,4393.4,12.97,77.59,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-BLR,BLR,Bengaluru Rural,Bengaluru,Doddaballapura,990923,2259,438.7,13.29,77.54,1986-08-15,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-RAM,RAM,Ramanagara,Bengaluru,Ramanagara,1082636,3556,304.5,12.72,77.28,2007-09-10,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-BEL,BEL,Belagavi,Belagavi,Belagavi,4779661,13415,356.3,15.85,74.5,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-BAL,BAL,Ballari,Kalaburagi,Ballari,1400970,4252,329.5,15.14,76.92,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-BID,BID,Bidar,Kalaburagi,Bidar,1703300,5448,312.6,17.91,77.52,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-VJP,VJP,Vijayapura,Belagavi,Vijayapura,2177331,10498,207.4,16.83,75.71,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-CHA,CHA,Chamarajanagara,Mysuru,Chamarajanagara,1020791,5101,200.1,11.92,76.94,1997-08-15,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-CHB,CHB,Chikkaballapura,Bengaluru,Chikkaballapura,1255104,4524,277.4,13.44,77.73,2007-09-10,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-CHM,CHM,Chikkamagaluru,Mysuru,Chikkamagaluru,1137961,7201,158.0,13.32,75.77,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-CHT,CHT,Chitradurga,Bengaluru,Chitradurga,1659456,8440,196.6,14.23,76.4,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-DAK,DAK,Dakshina Kannada,Mysuru,Mangaluru,2089649,4560,458.3,12.87,74.84,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-DAV,DAV,Davanagere,Bengaluru,Davanagere,1943491,4460,435.8,14.46,75.92,1997-08-15,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-DHA,DHA,Dharwad,Belagavi,Dharwad,1847023,4260,433.6,15.46,75.02,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-GAD,GAD,Gadag,Belagavi,Gadag,1064570,4656,228.6,15.43,75.63,1997-08-24,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-KAL,KAL,Kalaburagi,Kalaburagi,Kalaburagi,2566326,10951,234.3,17.33,76.83,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-HAS,HAS,Hassan,Mysuru,Hassan,1776421,6814,260.7,13.01,76.1,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-HAV,HAV,Haveri,Belagavi,Haveri,1597668,4823,331.3,14.79,75.4,1997-08-24,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-KOD,KOD,Kodagu,Mysuru,Madikeri,554519,4102,135.2,12.42,75.74,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-KOL,KOL,Kolar,Bengaluru,Kolar,1536401,3969,387.1,13.14,78.13,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-KOP,KOP,Koppal,Kalaburagi,Koppal,1389920,7189,193.3,15.35,76.15,1997-08-24,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-MAN,MAN,Mandya,Mysuru,Mandya,1805769,4961,364.0,12.52,76.9,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-MYS,MYS,Mysuru,Mysuru,Mysuru,3001127,6854,437.9,12.3,76.65,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-RAI,RAI,Raichur,Kalaburagi,Raichur,1928812,8440,228.5,16.21,77.36,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-SHI,SHI,Shivamogga,Bengaluru,Shivamogga,1752753,8477,206.8,13.93,75.57,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-TUM,TUM,Tumakuru,Bengaluru,Tumakuru,2678980,10597,252.8,13.34,77.1,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-UDU,UDU,Udupi,Mysuru,Udupi,1177361,3880,303.4,13.34,74.75,1997-08-25,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-UTK,UTK,Uttara Kannada,Belagavi,Karwar,1437169,10291,139.7,14.81,74.13,1956-11-01,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-VJN,VJN,Vijayanagara,Kalaburagi,Hosapete,1353628,5644,239.8,15.27,76.39,2020-11-18,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High
+DIST-YAD,YAD,Yadgir,Kalaburagi,Yadgir,1174271,5234,224.4,16.77,77.14,2009-12-30,"Census of India 2011 / Govt of Karnataka (via Wikipedia tabulation, CC BY-SA)",False,False,,High

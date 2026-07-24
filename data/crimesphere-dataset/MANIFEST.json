@@ -1,0 +1,434 @@
+{
+  "dataset_name": "CrimeSphere AI - Karnataka Public Crime Dataset",
+  "version": "1.0.0",
+  "generated_utc": "2026-07-24T08:58:36.349740+00:00",
+  "geography": "Karnataka, India (31 districts)",
+  "time_period": "2020-01-01 to 2026-07-24",
+  "license": "CC BY 4.0 (dataset compilation); underlying official facts are Government Open Data / public domain \u2014 see LICENSE_AND_SOURCES.md",
+  "files": {
+    "DATA_DICTIONARY.md": {
+      "type": "documentation"
+    },
+    "LICENSE_AND_SOURCES.md": {
+      "type": "documentation"
+    },
+    "README.md": {
+      "type": "documentation"
+    },
+    "arrests_and_outcomes.csv": {
+      "record_count": 523,
+      "official_or_derived_rows": 0,
+      "synthetic_rows": 523,
+      "columns": [
+        "arrest_id",
+        "investigation_id",
+        "persons_arrested_count",
+        "accused_age_bracket_agg",
+        "accused_gender_bucket_agg",
+        "court_outcome",
+        "sentence_bucket",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "crime_categories.csv": {
+      "record_count": 40,
+      "official_or_derived_rows": 40,
+      "synthetic_rows": 0,
+      "columns": [
+        "category_id",
+        "category_name",
+        "category_group",
+        "typical_legal_reference",
+        "source",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "crime_hotspots.csv": {
+      "record_count": 560,
+      "official_or_derived_rows": 0,
+      "synthetic_rows": 560,
+      "columns": [
+        "hotspot_id",
+        "district_id",
+        "latitude_approx",
+        "longitude_approx",
+        "dominant_category_group",
+        "incident_density_score_0_100",
+        "time_of_day_pattern",
+        "trend_direction",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "cybercrime.csv": {
+      "record_count": 560,
+      "official_or_derived_rows": 0,
+      "synthetic_rows": 560,
+      "columns": [
+        "cyber_id",
+        "district_id",
+        "year",
+        "month",
+        "category_id",
+        "amount_involved_bucket_inr",
+        "reporting_channel",
+        "resolution_status",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "district_boundaries.geojson": {
+      "feature_count": 31
+    },
+    "districts.csv": {
+      "record_count": 31,
+      "official_or_derived_rows": 31,
+      "synthetic_rows": 0,
+      "columns": [
+        "district_id",
+        "district_code",
+        "district_name",
+        "division",
+        "headquarters",
+        "population_2011_census",
+        "area_sq_km",
+        "population_density_per_sqkm_2011",
+        "latitude_approx",
+        "longitude_approx",
+        "established_date",
+        "source",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "evidence_metadata.csv": {
+      "record_count": 1066,
+      "official_or_derived_rows": 0,
+      "synthetic_rows": 1066,
+      "columns": [
+        "evidence_id",
+        "investigation_id",
+        "evidence_type",
+        "collection_date_est",
+        "chain_of_custody_hash",
+        "storage_status",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "festival_calendar.csv": {
+      "record_count": 14,
+      "official_or_derived_rows": 14,
+      "synthetic_rows": 0,
+      "columns": [
+        "festival_name",
+        "typical_period",
+        "regional_note",
+        "typical_crime_impact_note_est",
+        "source",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "financial_fraud.csv": {
+      "record_count": 560,
+      "official_or_derived_rows": 0,
+      "synthetic_rows": 560,
+      "columns": [
+        "fraud_id",
+        "district_id",
+        "year",
+        "fraud_type",
+        "amount_involved_bucket_inr",
+        "victim_count_est",
+        "channel",
+        "recovery_status",
+        "linked_fir_id",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "firs.csv": {
+      "record_count": 1400,
+      "official_or_derived_rows": 0,
+      "synthetic_rows": 1400,
+      "columns": [
+        "fir_id",
+        "district_id",
+        "police_station_id",
+        "category_id",
+        "date_filed",
+        "year",
+        "month",
+        "primary_section_id",
+        "fir_status",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "forecasting_history.csv": {
+      "record_count": 7347,
+      "official_or_derived_rows": 0,
+      "synthetic_rows": 7347,
+      "columns": [
+        "record_id",
+        "district_id",
+        "category_group",
+        "year",
+        "month",
+        "reported_case_count_est",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "incidents.csv": {
+      "record_count": 2615,
+      "official_or_derived_rows": 0,
+      "synthetic_rows": 2615,
+      "columns": [
+        "incident_id",
+        "fir_id",
+        "district_id",
+        "incident_date",
+        "time_bucket",
+        "location_type",
+        "category_id",
+        "latitude_approx",
+        "longitude_approx",
+        "victim_count",
+        "weapon_used",
+        "modus_operandi_code",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "investigations.csv": {
+      "record_count": 650,
+      "official_or_derived_rows": 0,
+      "synthetic_rows": 650,
+      "columns": [
+        "investigation_id",
+        "fir_id",
+        "investigating_station_id",
+        "start_date",
+        "status",
+        "days_to_chargesheet_est",
+        "officers_assigned_est",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "legal_sections.csv": {
+      "record_count": 49,
+      "official_or_derived_rows": 49,
+      "synthetic_rows": 0,
+      "columns": [
+        "section_id",
+        "act",
+        "section_number",
+        "title",
+        "effective_from",
+        "effective_to",
+        "source",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "network_relationships.csv": {
+      "record_count": 1150,
+      "official_or_derived_rows": 0,
+      "synthetic_rows": 1150,
+      "columns": [
+        "link_id",
+        "node_a_hash",
+        "node_b_hash",
+        "relationship_type",
+        "related_fir_id",
+        "confidence_score_0_1",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "offender_aggregates.csv": {
+      "record_count": 560,
+      "official_or_derived_rows": 0,
+      "synthetic_rows": 560,
+      "columns": [
+        "aggregate_id",
+        "district_id",
+        "year",
+        "category_id",
+        "offender_age_bracket",
+        "offender_gender_bucket",
+        "offender_count",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "police_station_boundaries.geojson": {
+      "feature_count": 218
+    },
+    "police_stations.csv": {
+      "record_count": 218,
+      "official_or_derived_rows": 0,
+      "synthetic_rows": 218,
+      "columns": [
+        "station_id",
+        "district_id",
+        "station_name",
+        "station_type",
+        "latitude_approx",
+        "longitude_approx",
+        "jurisdiction_population_est",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "population_statistics.csv": {
+      "record_count": 31,
+      "official_or_derived_rows": 31,
+      "synthetic_rows": 0,
+      "columns": [
+        "district_id",
+        "district_name",
+        "population_2011_census",
+        "area_sq_km",
+        "density_per_sqkm_2011",
+        "urban_population_pct_est",
+        "source",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "road_network_summary.csv": {
+      "record_count": 31,
+      "official_or_derived_rows": 0,
+      "synthetic_rows": 31,
+      "columns": [
+        "district_id",
+        "national_highway_km_est",
+        "state_highway_km_est",
+        "road_density_km_per_100sqkm_est",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "validation_report.txt": {
+      "type": "documentation"
+    },
+    "vehicles.csv": {
+      "record_count": 560,
+      "official_or_derived_rows": 0,
+      "synthetic_rows": 560,
+      "columns": [
+        "vehicle_record_id",
+        "district_id",
+        "record_type",
+        "vehicle_type",
+        "year_of_record",
+        "color_bucket",
+        "recovery_status",
+        "linked_fir_id",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "victim_aggregates.csv": {
+      "record_count": 560,
+      "official_or_derived_rows": 0,
+      "synthetic_rows": 560,
+      "columns": [
+        "aggregate_id",
+        "district_id",
+        "year",
+        "category_id",
+        "victim_age_bracket",
+        "victim_gender_bucket",
+        "victim_count",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    },
+    "weather_history.csv": {
+      "record_count": 1054,
+      "official_or_derived_rows": 0,
+      "synthetic_rows": 1054,
+      "columns": [
+        "record_id",
+        "district_id",
+        "climate_zone_bucket",
+        "date_est",
+        "temp_max_c_est",
+        "temp_min_c_est",
+        "rainfall_mm_est",
+        "humidity_pct_est",
+        "synthetic_demo_data",
+        "assumption_based",
+        "assumption_reason",
+        "confidence"
+      ]
+    }
+  },
+  "totals": {
+    "total_csv_rows": 19579,
+    "official_or_derived_rows": 165,
+    "synthetic_rows": 19414,
+    "pct_official_or_derived": 0.84,
+    "pct_synthetic": 99.16,
+    "total_files": 27
+  },
+  "methodology": {
+    "priority_order": [
+      "Level 1 - Official Government Data",
+      "Level 2 - Official Aggregate Statistics",
+      "Level 3 - Government Reports",
+      "Level 4 - Public Open Data",
+      "Level 5 - Peer-reviewed Research",
+      "Level 6 - Statistical Estimation",
+      "Level 7 - Assumption-Based Synthetic Data"
+    ],
+    "note": "Official data used wherever available (districts, census figures, legal codes, one 2022 NCRB Karnataka aggregate). Row-level operational data (FIRs, incidents, investigations, etc.) is not publicly released by any Indian government portal at bulk/row level, so those tables are Level 6/7 assumption-based synthetic records, each flagged with synthetic_demo_data, assumption_based, assumption_reason, and confidence fields."
+  }
+}

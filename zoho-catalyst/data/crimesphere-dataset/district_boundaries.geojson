@@ -1,0 +1,1183 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-BAG",
+    "district_name": "Bagalkote",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       75.32,
+       15.81
+      ],
+      [
+       76.08,
+       15.81
+      ],
+      [
+       76.08,
+       16.55
+      ],
+      [
+       75.32,
+       16.55
+      ],
+      [
+       75.32,
+       15.81
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-BLU",
+    "district_name": "Bengaluru Urban",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       77.37,
+       12.76
+      ],
+      [
+       77.81,
+       12.76
+      ],
+      [
+       77.81,
+       13.18
+      ],
+      [
+       77.37,
+       13.18
+      ],
+      [
+       77.37,
+       12.76
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-BLR",
+    "district_name": "Bengaluru Rural",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       77.32,
+       13.08
+      ],
+      [
+       77.76,
+       13.08
+      ],
+      [
+       77.76,
+       13.5
+      ],
+      [
+       77.32,
+       13.5
+      ],
+      [
+       77.32,
+       13.08
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-RAM",
+    "district_name": "Ramanagara",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       77.0,
+       12.45
+      ],
+      [
+       77.56,
+       12.45
+      ],
+      [
+       77.56,
+       12.99
+      ],
+      [
+       77.0,
+       12.99
+      ],
+      [
+       77.0,
+       12.45
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-BEL",
+    "district_name": "Belagavi",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       73.96,
+       15.33
+      ],
+      [
+       75.04,
+       15.33
+      ],
+      [
+       75.04,
+       16.37
+      ],
+      [
+       73.96,
+       16.37
+      ],
+      [
+       73.96,
+       15.33
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-BAL",
+    "district_name": "Ballari",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       76.62,
+       14.85
+      ],
+      [
+       77.22,
+       14.85
+      ],
+      [
+       77.22,
+       15.43
+      ],
+      [
+       76.62,
+       15.43
+      ],
+      [
+       76.62,
+       14.85
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-BID",
+    "district_name": "Bidar",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       77.18,
+       17.58
+      ],
+      [
+       77.86,
+       17.58
+      ],
+      [
+       77.86,
+       18.24
+      ],
+      [
+       77.18,
+       18.24
+      ],
+      [
+       77.18,
+       17.58
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-VJP",
+    "district_name": "Vijayapura",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       75.23,
+       16.37
+      ],
+      [
+       76.19,
+       16.37
+      ],
+      [
+       76.19,
+       17.29
+      ],
+      [
+       75.23,
+       17.29
+      ],
+      [
+       75.23,
+       16.37
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-CHA",
+    "district_name": "Chamarajanagara",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       76.61,
+       11.6
+      ],
+      [
+       77.27,
+       11.6
+      ],
+      [
+       77.27,
+       12.24
+      ],
+      [
+       76.61,
+       12.24
+      ],
+      [
+       76.61,
+       11.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-CHB",
+    "district_name": "Chikkaballapura",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       77.42,
+       13.14
+      ],
+      [
+       78.04,
+       13.14
+      ],
+      [
+       78.04,
+       13.74
+      ],
+      [
+       77.42,
+       13.74
+      ],
+      [
+       77.42,
+       13.14
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-CHM",
+    "district_name": "Chikkamagaluru",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       75.38,
+       12.94
+      ],
+      [
+       76.16,
+       12.94
+      ],
+      [
+       76.16,
+       13.7
+      ],
+      [
+       75.38,
+       13.7
+      ],
+      [
+       75.38,
+       12.94
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-CHT",
+    "district_name": "Chitradurga",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       75.97,
+       13.82
+      ],
+      [
+       76.83,
+       13.82
+      ],
+      [
+       76.83,
+       14.64
+      ],
+      [
+       75.97,
+       14.64
+      ],
+      [
+       75.97,
+       13.82
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-DAK",
+    "district_name": "Dakshina Kannada",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       74.53,
+       12.57
+      ],
+      [
+       75.15,
+       12.57
+      ],
+      [
+       75.15,
+       13.17
+      ],
+      [
+       74.53,
+       13.17
+      ],
+      [
+       74.53,
+       12.57
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-DAV",
+    "district_name": "Davanagere",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       75.61,
+       14.16
+      ],
+      [
+       76.23,
+       14.16
+      ],
+      [
+       76.23,
+       14.76
+      ],
+      [
+       75.61,
+       14.76
+      ],
+      [
+       75.61,
+       14.16
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-DHA",
+    "district_name": "Dharwad",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       74.72,
+       15.17
+      ],
+      [
+       75.32,
+       15.17
+      ],
+      [
+       75.32,
+       15.75
+      ],
+      [
+       74.72,
+       15.75
+      ],
+      [
+       74.72,
+       15.17
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-GAD",
+    "district_name": "Gadag",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       75.31,
+       15.12
+      ],
+      [
+       75.95,
+       15.12
+      ],
+      [
+       75.95,
+       15.74
+      ],
+      [
+       75.31,
+       15.74
+      ],
+      [
+       75.31,
+       15.12
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-KAL",
+    "district_name": "Kalaburagi",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       76.34,
+       16.86
+      ],
+      [
+       77.32,
+       16.86
+      ],
+      [
+       77.32,
+       17.8
+      ],
+      [
+       76.34,
+       17.8
+      ],
+      [
+       76.34,
+       16.86
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-HAS",
+    "district_name": "Hassan",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       75.72,
+       12.64
+      ],
+      [
+       76.48,
+       12.64
+      ],
+      [
+       76.48,
+       13.38
+      ],
+      [
+       75.72,
+       13.38
+      ],
+      [
+       75.72,
+       12.64
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-HAV",
+    "district_name": "Haveri",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       75.08,
+       14.48
+      ],
+      [
+       75.72,
+       14.48
+      ],
+      [
+       75.72,
+       15.1
+      ],
+      [
+       75.08,
+       15.1
+      ],
+      [
+       75.08,
+       14.48
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-KOD",
+    "district_name": "Kodagu",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       75.44,
+       12.13
+      ],
+      [
+       76.04,
+       12.13
+      ],
+      [
+       76.04,
+       12.71
+      ],
+      [
+       75.44,
+       12.71
+      ],
+      [
+       75.44,
+       12.13
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-KOL",
+    "district_name": "Kolar",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       77.84,
+       12.86
+      ],
+      [
+       78.42,
+       12.86
+      ],
+      [
+       78.42,
+       13.42
+      ],
+      [
+       77.84,
+       13.42
+      ],
+      [
+       77.84,
+       12.86
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-KOP",
+    "district_name": "Koppal",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       75.76,
+       14.97
+      ],
+      [
+       76.54,
+       14.97
+      ],
+      [
+       76.54,
+       15.73
+      ],
+      [
+       75.76,
+       15.73
+      ],
+      [
+       75.76,
+       14.97
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-MAN",
+    "district_name": "Mandya",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       76.57,
+       12.2
+      ],
+      [
+       77.23,
+       12.2
+      ],
+      [
+       77.23,
+       12.84
+      ],
+      [
+       76.57,
+       12.84
+      ],
+      [
+       76.57,
+       12.2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-MYS",
+    "district_name": "Mysuru",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       76.27,
+       11.93
+      ],
+      [
+       77.03,
+       11.93
+      ],
+      [
+       77.03,
+       12.67
+      ],
+      [
+       76.27,
+       12.67
+      ],
+      [
+       76.27,
+       11.93
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-RAI",
+    "district_name": "Raichur",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       76.93,
+       15.8
+      ],
+      [
+       77.79,
+       15.8
+      ],
+      [
+       77.79,
+       16.62
+      ],
+      [
+       76.93,
+       16.62
+      ],
+      [
+       76.93,
+       15.8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-SHI",
+    "district_name": "Shivamogga",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       75.14,
+       13.52
+      ],
+      [
+       76.0,
+       13.52
+      ],
+      [
+       76.0,
+       14.34
+      ],
+      [
+       75.14,
+       14.34
+      ],
+      [
+       75.14,
+       13.52
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-TUM",
+    "district_name": "Tumakuru",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       76.62,
+       12.88
+      ],
+      [
+       77.58,
+       12.88
+      ],
+      [
+       77.58,
+       13.8
+      ],
+      [
+       76.62,
+       13.8
+      ],
+      [
+       76.62,
+       12.88
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-UDU",
+    "district_name": "Udupi",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       74.46,
+       13.06
+      ],
+      [
+       75.04,
+       13.06
+      ],
+      [
+       75.04,
+       13.62
+      ],
+      [
+       74.46,
+       13.62
+      ],
+      [
+       74.46,
+       13.06
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-UTK",
+    "district_name": "Uttara Kannada",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       73.66,
+       14.35
+      ],
+      [
+       74.6,
+       14.35
+      ],
+      [
+       74.6,
+       15.27
+      ],
+      [
+       73.66,
+       15.27
+      ],
+      [
+       73.66,
+       14.35
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-VJN",
+    "district_name": "Vijayanagara",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       76.04,
+       14.93
+      ],
+      [
+       76.74,
+       14.93
+      ],
+      [
+       76.74,
+       15.61
+      ],
+      [
+       76.04,
+       15.61
+      ],
+      [
+       76.04,
+       14.93
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "district_id": "DIST-YAD",
+    "district_name": "Yadgir",
+    "note": "ILLUSTRATIVE bounding-box approximation of district extent, not an authoritative cadastral boundary",
+    "synthetic_demo_data": true,
+    "assumption_based": true,
+    "confidence": "Low"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       76.8,
+       16.44
+      ],
+      [
+       77.48,
+       16.44
+      ],
+      [
+       77.48,
+       17.1
+      ],
+      [
+       76.8,
+       17.1
+      ],
+      [
+       76.8,
+       16.44
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+category_id,category_name,category_group,typical_legal_reference,source,synthetic_demo_data,assumption_based,assumption_reason,confidence
+CAT001,Murder,Violent Crime,IPC 302 / BNS 103,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT002,Attempt to Murder,Violent Crime,IPC 307 / BNS 109,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT003,Culpable Homicide not amounting to Murder,Violent Crime,IPC 304 / BNS 105,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT004,Kidnapping & Abduction,Violent Crime,IPC 363 / BNS 137,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT005,Robbery,Property Crime,IPC 392 / BNS 309,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT006,Dacoity,Property Crime,IPC 395 / BNS 310,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT007,Burglary / House-breaking,Property Crime,IPC 457-460 / BNS 331-333,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT008,Theft,Property Crime,IPC 379 / BNS 303,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT009,Motor Vehicle Theft,Property Crime,IPC 379 / BNS 303,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT010,Criminal Breach of Trust,Economic Offence,IPC 406 / BNS 316,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT011,Cheating,Economic Offence,IPC 420 / BNS 318,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT012,Counterfeiting,Economic Offence,IPC 489A-489E / BNS 178-182,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT013,Rape,Crime Against Women,IPC 376 / BNS 64,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT014,Assault on Women (Outraging Modesty),Crime Against Women,IPC 354 / BNS 74,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT015,Cruelty by Husband/Relatives,Crime Against Women,IPC 498A / BNS 85,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT016,Dowry Death,Crime Against Women,IPC 304B / BNS 80,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT017,Crime Against Children (POCSO),Crime Against Children,POCSO Act 2012,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT018,Crime Against Senior Citizens,Crime Against Vulnerable Groups,Various,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT019,Crime Against SC/ST,Crime Against Vulnerable Groups,SC/ST (POA) Act 1989,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT020,Riots,Public Order,IPC 147-151 / BNS 189-193,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT021,Arson,Property Crime,IPC 435-436 / BNS 324-325,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT022,Financial Fraud (Banking),Economic Offence,IPC 420 / BNS 318 + IT Act,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT023,Financial Fraud (Investment/Ponzi),Economic Offence,IPC 420 / BNS 318,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT024,Cyber Fraud - Financial,Cyber Crime,IT Act 2000 S.66C/66D,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT025,Cyber Fraud - Non Financial,Cyber Crime,IT Act 2000,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT026,Online Harassment / Cyberstalking,Cyber Crime,IT Act 2000 S.66E / IPC 354D,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT027,Identity Theft (Cyber),Cyber Crime,IT Act 2000 S.66C,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT028,Ransomware / Hacking,Cyber Crime,IT Act 2000 S.66,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT029,Social Media Related Offence,Cyber Crime,IT Act 2000,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT030,Narcotics (NDPS),Special & Local Laws,NDPS Act 1985,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT031,Excise Offence,Special & Local Laws,Karnataka Excise Act,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT032,Gambling,Special & Local Laws,Karnataka Police Act,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT033,Corruption / Bribery,Economic Offence,Prevention of Corruption Act 1988,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT034,Traffic Accident (Fatal),Road Safety,Motor Vehicles Act 1988,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT035,Traffic Accident (Non-Fatal),Road Safety,Motor Vehicles Act 1988,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT036,Missing Person,Public Safety,Karnataka Police Act,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT037,Public Nuisance,Public Order,IPC 268 / BNS 269,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT038,Extortion,Property Crime,IPC 383-389 / BNS 308,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT039,Forgery,Economic Offence,IPC 463-471 / BNS 336-340,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High
+CAT040,Human Trafficking,Crime Against Vulnerable Groups,IPC 370 / BNS 143,NCRB 'Crime in India' standard head-wise classification (public reporting scheme),False,False,,High

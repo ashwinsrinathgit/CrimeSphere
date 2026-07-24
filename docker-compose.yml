@@ -1,0 +1,61 @@
+version: "3.9"
+
+services:
+  api:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: crimesphere-api
+    environment:
+      CRIMESPHERE_ENV: docker
+      CRIMESPHERE_DATABASE_URL: postgresql+psycopg://crimesphere:crimesphere@postgres:5432/crimesphere
+      CRIMESPHERE_NEO4J_URI: bolt://neo4j:7687
+      CRIMESPHERE_NEO4J_USER: neo4j
+      CRIMESPHERE_NEO4J_PASSWORD: crimesphere-neo4j
+      CRIMESPHERE_CHROMA_PATH: /data/chroma
+      CRIMESPHERE_JWT_SECRET: crimesphere-dev-secret
+    volumes:
+      - ./backend:/app
+      - chroma-data:/data/chroma
+    ports:
+      - "8000:8000"
+    depends_on:
+      - postgres
+      - neo4j
+      - chroma
+
+  postgres:
+    image: postgres:16
+    container_name: crimesphere-postgres
+    environment:
+      POSTGRES_DB: crimesphere
+      POSTGRES_USER: crimesphere
+      POSTGRES_PASSWORD: crimesphere
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+
+  neo4j:
+    image: neo4j:5.23
+    container_name: crimesphere-neo4j
+    environment:
+      NEO4J_AUTH: neo4j/crimesphere-neo4j
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    volumes:
+      - neo4j-data:/data
+
+  chroma:
+    image: chromadb/chroma:0.5.5
+    container_name: crimesphere-chroma
+    ports:
+      - "8001:8000"
+    volumes:
+      - chroma-data:/chroma/chroma
+
+volumes:
+  postgres-data:
+  neo4j-data:
+  chroma-data:

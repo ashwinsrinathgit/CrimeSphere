@@ -1,0 +1,144 @@
+CrimeSphere AI — Karnataka Public Crime Dataset — Validation Report
+Generated: 2026-07-24T08:58:19.626523Z
+==============================================================================
+
+--- Duplicate ID check ---
+[OK]   districts.csv: 31 unique district_id values
+[OK]   police_stations.csv: 218 unique station_id values
+[OK]   crime_categories.csv: 40 unique category_id values
+[OK]   legal_sections.csv: 49 unique section_id values
+[OK]   firs.csv: 1400 unique fir_id values
+[OK]   incidents.csv: 2615 unique incident_id values
+[OK]   investigations.csv: 650 unique investigation_id values
+[OK]   evidence_metadata.csv: 1066 unique evidence_id values
+[OK]   arrests_and_outcomes.csv: 523 unique arrest_id values
+[OK]   crime_hotspots.csv: 560 unique hotspot_id values
+[OK]   vehicles.csv: 560 unique vehicle_record_id values
+[OK]   financial_fraud.csv: 560 unique fraud_id values
+[OK]   cybercrime.csv: 560 unique cyber_id values
+[OK]   offender_aggregates.csv: 560 unique aggregate_id values
+[OK]   victim_aggregates.csv: 560 unique aggregate_id values
+[OK]   network_relationships.csv: 1150 unique link_id values
+[OK]   forecasting_history.csv: 7347 unique record_id values
+[OK]   weather_history.csv: 1054 unique record_id values
+
+--- Foreign key integrity ---
+[OK]   police_stations.csv.district_id -> districts: all 218 references valid
+[OK]   firs.csv.district_id -> districts: all 1400 references valid
+[OK]   firs.csv.police_station_id -> police_stations: all 1400 references valid
+[OK]   firs.csv.category_id -> crime_categories: all 1400 references valid
+[OK]   incidents.csv.fir_id -> firs: all 2615 references valid
+[OK]   incidents.csv.district_id -> districts: all 2615 references valid
+[OK]   investigations.csv.fir_id -> firs: all 650 references valid
+[OK]   investigations.csv.investigating_station_id -> police_stations: all 650 references valid
+[OK]   evidence_metadata.csv.investigation_id -> investigations: all 1066 references valid
+[OK]   arrests_and_outcomes.csv.investigation_id -> investigations: all 523 references valid
+[OK]   crime_hotspots.csv.district_id -> districts: all 560 references valid
+[OK]   vehicles.csv.district_id -> districts: all 560 references valid
+[OK]   vehicles.csv.linked_fir_id -> firs: all 560 references valid
+[OK]   financial_fraud.csv.district_id -> districts: all 560 references valid
+[OK]   financial_fraud.csv.linked_fir_id -> firs: all 560 references valid
+[OK]   cybercrime.csv.district_id -> districts: all 560 references valid
+[OK]   offender_aggregates.csv.district_id -> districts: all 560 references valid
+[OK]   victim_aggregates.csv.district_id -> districts: all 560 references valid
+[OK]   network_relationships.csv.related_fir_id -> firs: all 1150 references valid
+[OK]   forecasting_history.csv.district_id -> districts: all 7347 references valid
+[OK]   weather_history.csv.district_id -> districts: all 1054 references valid
+[OK]   population_statistics.csv.district_id -> districts: all 31 references valid
+[OK]   road_network_summary.csv.district_id -> districts: all 31 references valid
+
+--- Date format check (ISO 8601) ---
+[OK]   districts.csv: all dates ISO-8601 formatted
+[OK]   firs.csv: all dates ISO-8601 formatted
+[OK]   incidents.csv: all dates ISO-8601 formatted
+[OK]   investigations.csv: all dates ISO-8601 formatted
+[OK]   weather_history.csv: all dates ISO-8601 formatted
+
+--- Coordinate validity (lat 11-19, lon 74-79) ---
+[OK]   districts.csv: all coordinates within expected bounding box
+[OK]   police_stations.csv: all coordinates within expected bounding box
+[OK]   incidents.csv: all coordinates within expected bounding box
+[OK]   crime_hotspots.csv: all coordinates within expected bounding box
+
+--- Hash format check (evidence chain-of-custody, SHA-256) ---
+[OK]   evidence_metadata.csv: all chain_of_custody_hash values are valid SHA-256
+
+--- synthetic_demo_data / assumption_based flag presence ---
+[OK]   arrests_and_outcomes.csv: synthetic_demo_data flag present on all 523 rows
+[OK]   crime_categories.csv: synthetic_demo_data flag present on all 40 rows
+[OK]   crime_hotspots.csv: synthetic_demo_data flag present on all 560 rows
+[OK]   cybercrime.csv: synthetic_demo_data flag present on all 560 rows
+[OK]   districts.csv: synthetic_demo_data flag present on all 31 rows
+[OK]   evidence_metadata.csv: synthetic_demo_data flag present on all 1066 rows
+[OK]   festival_calendar.csv: synthetic_demo_data flag present on all 14 rows
+[OK]   financial_fraud.csv: synthetic_demo_data flag present on all 560 rows
+[OK]   firs.csv: synthetic_demo_data flag present on all 1400 rows
+[OK]   forecasting_history.csv: synthetic_demo_data flag present on all 7347 rows
+[OK]   incidents.csv: synthetic_demo_data flag present on all 2615 rows
+[OK]   investigations.csv: synthetic_demo_data flag present on all 650 rows
+[OK]   legal_sections.csv: synthetic_demo_data flag present on all 49 rows
+[OK]   network_relationships.csv: synthetic_demo_data flag present on all 1150 rows
+[OK]   offender_aggregates.csv: synthetic_demo_data flag present on all 560 rows
+[OK]   police_stations.csv: synthetic_demo_data flag present on all 218 rows
+[OK]   population_statistics.csv: synthetic_demo_data flag present on all 31 rows
+[OK]   road_network_summary.csv: synthetic_demo_data flag present on all 31 rows
+[OK]   vehicles.csv: synthetic_demo_data flag present on all 560 rows
+[OK]   victim_aggregates.csv: synthetic_demo_data flag present on all 560 rows
+[OK]   weather_history.csv: synthetic_demo_data flag present on all 1054 rows
+
+--- UTF-8 / delimiter sanity check ---
+[OK]   arrests_and_outcomes.csv: valid UTF-8, comma-delimited
+[OK]   crime_categories.csv: valid UTF-8, comma-delimited
+[OK]   crime_hotspots.csv: valid UTF-8, comma-delimited
+[OK]   cybercrime.csv: valid UTF-8, comma-delimited
+[OK]   districts.csv: valid UTF-8, comma-delimited
+[OK]   evidence_metadata.csv: valid UTF-8, comma-delimited
+[OK]   festival_calendar.csv: valid UTF-8, comma-delimited
+[OK]   financial_fraud.csv: valid UTF-8, comma-delimited
+[OK]   firs.csv: valid UTF-8, comma-delimited
+[OK]   forecasting_history.csv: valid UTF-8, comma-delimited
+[OK]   incidents.csv: valid UTF-8, comma-delimited
+[OK]   investigations.csv: valid UTF-8, comma-delimited
+[OK]   legal_sections.csv: valid UTF-8, comma-delimited
+[OK]   network_relationships.csv: valid UTF-8, comma-delimited
+[OK]   offender_aggregates.csv: valid UTF-8, comma-delimited
+[OK]   police_stations.csv: valid UTF-8, comma-delimited
+[OK]   population_statistics.csv: valid UTF-8, comma-delimited
+[OK]   road_network_summary.csv: valid UTF-8, comma-delimited
+[OK]   vehicles.csv: valid UTF-8, comma-delimited
+[OK]   victim_aggregates.csv: valid UTF-8, comma-delimited
+[OK]   weather_history.csv: valid UTF-8, comma-delimited
+
+--- GeoJSON structural check ---
+[OK]   district_boundaries.geojson: valid FeatureCollection, 31 features
+[OK]   police_station_boundaries.geojson: valid FeatureCollection, 218 features
+
+==============================================================================
+TOTAL ERRORS:   0
+TOTAL WARNINGS: 0
+TOTAL CSV ROWS ACROSS ALL TABLES: 19579
+
+Row counts by file:
+  arrests_and_outcomes.csv                   523
+  crime_categories.csv                        40
+  crime_hotspots.csv                         560
+  cybercrime.csv                             560
+  districts.csv                               31
+  evidence_metadata.csv                    1,066
+  festival_calendar.csv                       14
+  financial_fraud.csv                        560
+  firs.csv                                 1,400
+  forecasting_history.csv                  7,347
+  incidents.csv                            2,615
+  investigations.csv                         650
+  legal_sections.csv                          49
+  network_relationships.csv                1,150
+  offender_aggregates.csv                    560
+  police_stations.csv                        218
+  population_statistics.csv                   31
+  road_network_summary.csv                    31
+  vehicles.csv                               560
+  victim_aggregates.csv                      560
+  weather_history.csv                      1,054
+
+VALIDATION STATUS: PASS
